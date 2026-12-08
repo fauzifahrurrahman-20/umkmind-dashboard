@@ -106,7 +106,7 @@ def render_html(markup: str) -> None:
 
 
 def inject_custom_css() -> None:
-    """Inject Deep Ocean Coastal Dark Mode CSS, Top Navbar styling, and Plus Jakarta Sans."""
+    """Inject Bright Coastal Ocean Light Mode CSS, Top Navbar styling, and Plus Jakarta Sans."""
     css = """
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
@@ -118,10 +118,10 @@ def inject_custom_css() -> None:
     section[data-testid="stSidebar"] {display: none !important;}
     div[data-testid="stSidebarCollapsedControl"] {display: none !important;}
 
-    /* Base dark ocean canvas & Plus Jakarta Sans typography */
+    /* Base Coastal Ocean Light canvas & Plus Jakarta Sans typography */
     html, body, .stApp {
-        background: radial-gradient(circle at 15% 0%, #0B2545 0%, #061121 48%, #040B17 100%) !important;
-        color: #F0F9FF !important;
+        background: linear-gradient(180deg, #E3F0FF 0%, #F0F7FF 45%, #F8FBFF 100%) !important;
+        color: #0F172A !important;
         font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     }
     .stApp p, .stApp h1, .stApp h2, .stApp h3, .stApp h4, .stApp label,
@@ -134,13 +134,13 @@ def inject_custom_css() -> None:
         max-width: 1380px !important;
     }
 
-    /* Top Glassmorphic Shell & Ocean Header Banner */
+    /* Top Ocean Coastal Header Banner */
     .top-ocean-banner {
-        background: linear-gradient(135deg, #082F49 0%, #0369A1 60%, #0891B2 100%);
+        background: linear-gradient(135deg, #0369A1 0%, #0284C7 52%, #0891B2 100%);
         border-radius: 16px;
         padding: 1.35rem 1.75rem;
-        border: 1px solid rgba(56, 189, 248, 0.30);
-        box-shadow: 0 12px 32px rgba(2, 132, 199, 0.22);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        box-shadow: 0 10px 28px rgba(2, 132, 199, 0.20);
         margin-bottom: 0.9rem;
         position: relative;
         overflow: hidden;
@@ -161,9 +161,9 @@ def inject_custom_css() -> None:
         width: 50px;
         height: 50px;
         border-radius: 14px;
-        background: rgba(255, 255, 255, 0.14);
+        background: rgba(255, 255, 255, 0.20);
         backdrop-filter: blur(8px);
-        border: 1px solid rgba(255, 255, 255, 0.25);
+        border: 1px solid rgba(255, 255, 255, 0.35);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -188,10 +188,10 @@ def inject_custom_css() -> None:
         display: inline-flex;
         align-items: center;
         gap: 0.45rem;
-        background: rgba(6, 17, 33, 0.55);
+        background: rgba(255, 255, 255, 0.18);
         backdrop-filter: blur(10px);
-        border: 1px solid rgba(56, 189, 248, 0.35);
-        color: #7DD3FC;
+        border: 1px solid rgba(255, 255, 255, 0.40);
+        color: #FFFFFF;
         padding: 0.42rem 0.9rem;
         border-radius: 999px;
         font-size: 0.78rem;
@@ -202,62 +202,62 @@ def inject_custom_css() -> None:
         width: 8px;
         height: 8px;
         border-radius: 50%;
-        background: #22D3EE;
-        box-shadow: 0 0 8px #22D3EE;
+        background: #67E8F9;
+        box-shadow: 0 0 8px #67E8F9;
         display: inline-block;
     }
 
-    /* Glassmorphic Top Pill Navbar Container */
+    /* Glassmorphic Top Pill Navbar Container (Light Ocean) */
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.navbar-marker) {
-        background: rgba(15, 33, 56, 0.85) !important;
+        background: rgba(255, 255, 255, 0.90) !important;
         backdrop-filter: blur(12px) !important;
         -webkit-backdrop-filter: blur(12px) !important;
-        border: 1px solid rgba(56, 189, 248, 0.22) !important;
+        border: 1px solid rgba(2, 132, 199, 0.18) !important;
         border-radius: 16px !important;
         padding: 0.55rem 0.7rem !important;
         margin-bottom: 1.15rem !important;
-        box-shadow: 0 8px 24px rgba(2, 12, 27, 0.45) !important;
+        box-shadow: 0 6px 20px rgba(2, 132, 199, 0.08) !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.navbar-marker) button[kind="primary"] {
-        background: linear-gradient(135deg, #0284C7 0%, #06B6D4 100%) !important;
-        border: 1px solid rgba(125, 211, 252, 0.55) !important;
+        background: linear-gradient(135deg, #0284C7 0%, #0891B2 100%) !important;
+        border: 1px solid rgba(2, 132, 199, 0.40) !important;
         color: #FFFFFF !important;
         font-weight: 700 !important;
         border-radius: 11px !important;
-        box-shadow: 0 4px 16px rgba(6, 182, 212, 0.35) !important;
+        box-shadow: 0 4px 14px rgba(2, 132, 199, 0.28) !important;
         min-height: 2.65rem !important;
         transition: all 0.2s ease !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.navbar-marker) button[kind="secondary"] {
         background: transparent !important;
         border: 1px solid transparent !important;
-        color: #94A3B8 !important;
+        color: #334155 !important;
         font-weight: 600 !important;
         border-radius: 11px !important;
         min-height: 2.65rem !important;
         transition: all 0.2s ease !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.navbar-marker) button[kind="secondary"]:hover {
-        background: rgba(56, 189, 248, 0.12) !important;
-        border-color: rgba(56, 189, 248, 0.28) !important;
-        color: #F0F9FF !important;
+        background: rgba(2, 132, 199, 0.08) !important;
+        border-color: rgba(2, 132, 199, 0.24) !important;
+        color: #0369A1 !important;
     }
 
-    /* Dark Elevated Bento & Chart Containers */
+    /* Crisp White Elevated Bento & Chart Containers */
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.ocean-card-marker) {
-        background: #0F2138 !important;
-        border: 1px solid rgba(56, 189, 248, 0.20) !important;
+        background: #FFFFFF !important;
+        border: 1px solid rgba(2, 132, 199, 0.16) !important;
         border-radius: 16px !important;
         padding: 1rem 1.15rem !important;
-        box-shadow: 0 6px 20px rgba(2, 12, 27, 0.35) !important;
+        box-shadow: 0 4px 18px rgba(14, 116, 144, 0.07) !important;
         margin-bottom: 0.85rem !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.filter-card-marker) {
-        background: linear-gradient(180deg, rgba(15, 33, 56, 0.95) 0%, rgba(14, 30, 52, 0.95) 100%) !important;
-        border: 1px solid rgba(56, 189, 248, 0.25) !important;
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%) !important;
+        border: 1px solid rgba(2, 132, 199, 0.22) !important;
         border-radius: 16px !important;
         padding: 0.95rem 1.25rem !important;
-        box-shadow: 0 6px 22px rgba(2, 12, 27, 0.40) !important;
+        box-shadow: 0 6px 20px rgba(2, 132, 199, 0.08) !important;
         margin-bottom: 1.2rem !important;
     }
     .filter-header {
@@ -265,24 +265,24 @@ def inject_custom_css() -> None:
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.06em;
-        color: #38BDF8;
+        color: #0369A1;
         margin-bottom: 0.35rem;
     }
 
-    /* KPI Cards with Hover Glow */
+    /* KPI Cards with Soft Coastal Shadow & Hover Lift */
     .kpi-card {
-        background: linear-gradient(180deg, #0F2138 0%, #0E1E34 100%);
-        border: 1px solid rgba(56, 189, 248, 0.20);
+        background: #FFFFFF;
+        border: 1px solid rgba(2, 132, 199, 0.18);
         border-radius: 16px;
         padding: 1.2rem 1.3rem;
-        box-shadow: 0 6px 18px rgba(2, 12, 27, 0.35);
+        box-shadow: 0 4px 16px rgba(14, 116, 144, 0.07);
         transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
         height: 100%;
     }
     .kpi-card:hover {
         transform: translateY(-4px);
-        border-color: #38BDF8;
-        box-shadow: 0 8px 24px rgba(14, 165, 233, 0.18);
+        border-color: #0284C7;
+        box-shadow: 0 10px 24px rgba(2, 132, 199, 0.15);
     }
     .kpi-top {
         display: flex;
@@ -294,44 +294,44 @@ def inject_custom_css() -> None:
         width: 40px;
         height: 40px;
         border-radius: 12px;
-        background: rgba(56, 189, 248, 0.15);
-        border: 1px solid rgba(56, 189, 248, 0.28);
+        background: #E0F2FE;
+        border: 1px solid #BAE6FD;
         display: flex;
         align-items: center;
         justify-content: center;
         font-size: 1.15rem;
     }
     .kpi-icon-badge.gold {
-        background: rgba(251, 191, 36, 0.14);
-        border-color: rgba(251, 191, 36, 0.32);
+        background: #FEF3C7;
+        border-color: #FDE68A;
     }
     .kpi-label {
         font-size: 0.78rem;
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.05em;
-        color: #94A3B8;
+        color: #475569;
     }
     .kpi-value {
         font-size: 1.95rem;
         font-weight: 800;
-        color: #F0F9FF;
+        color: #0F172A;
         line-height: 1.15;
         margin-bottom: 0.3rem;
     }
     .kpi-sub {
         font-size: 0.82rem;
-        color: #94A3B8;
+        color: #64748B;
     }
 
     /* Section Headings */
     .section-heading {
         font-size: 1.12rem;
         font-weight: 700;
-        color: #F0F9FF;
+        color: #0F172A;
         margin: 1.15rem 0 0.65rem 0;
         padding-bottom: 0.45rem;
-        border-bottom: 1px solid rgba(56, 189, 248, 0.20);
+        border-bottom: 2px solid rgba(2, 132, 199, 0.18);
         display: flex;
         align-items: center;
         gap: 0.5rem;
@@ -339,26 +339,27 @@ def inject_custom_css() -> None:
 
     /* Bundling & Simulator Cards */
     .bundle-card {
-        background: linear-gradient(180deg, #132944 0%, #0E1E34 100%);
-        border: 1px solid rgba(56, 189, 248, 0.22);
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+        border: 1px solid rgba(2, 132, 199, 0.18);
         border-radius: 16px;
         padding: 1.25rem 1.35rem;
-        box-shadow: 0 6px 20px rgba(2, 12, 27, 0.35);
+        box-shadow: 0 4px 16px rgba(14, 116, 144, 0.07);
         margin-bottom: 0.85rem;
-        transition: transform 0.2s ease, border-color 0.2s ease;
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
         height: 100%;
     }
     .bundle-card:hover {
         transform: translateY(-3px);
-        border-color: #38BDF8;
+        border-color: #0284C7;
+        box-shadow: 0 10px 24px rgba(2, 132, 199, 0.14);
     }
     .gold-badge {
         display: inline-flex;
         align-items: center;
         gap: 0.35rem;
-        background: rgba(251, 191, 36, 0.16);
-        border: 1px solid rgba(251, 191, 36, 0.42);
-        color: #FBBF24;
+        background: #FEF3C7;
+        border: 1px solid #F59E0B;
+        color: #B45309;
         font-size: 0.74rem;
         font-weight: 700;
         padding: 0.22rem 0.7rem;
@@ -369,9 +370,9 @@ def inject_custom_css() -> None:
         display: inline-flex;
         align-items: center;
         gap: 0.35rem;
-        background: rgba(56, 189, 248, 0.15);
-        border: 1px solid rgba(56, 189, 248, 0.35);
-        color: #38BDF8;
+        background: #E0F2FE;
+        border: 1px solid #7DD3FC;
+        color: #0369A1;
         font-size: 0.74rem;
         font-weight: 700;
         padding: 0.22rem 0.7rem;
@@ -380,25 +381,23 @@ def inject_custom_css() -> None:
     }
     .lift-glow-pill {
         display: inline-block;
-        background: rgba(34, 211, 238, 0.16);
-        border: 1px solid rgba(34, 211, 238, 0.50);
-        color: #22D3EE;
-        box-shadow: 0 0 12px rgba(34, 211, 238, 0.20);
+        background: #ECFEFF;
+        border: 1px solid #22D3EE;
+        color: #0E7490;
         font-size: 0.78rem;
         font-weight: 700;
         padding: 0.22rem 0.65rem;
         border-radius: 999px;
     }
     .lift-glow-pill.gold {
-        background: rgba(251, 191, 36, 0.16);
-        border-color: rgba(251, 191, 36, 0.55);
-        color: #FBBF24;
-        box-shadow: 0 0 12px rgba(251, 191, 36, 0.22);
+        background: #FEF3C7;
+        border-color: #F59E0B;
+        color: #B45309;
     }
     .bundle-title {
         font-size: 1.02rem;
         font-weight: 700;
-        color: #F0F9FF;
+        color: #0F172A;
         margin-bottom: 0.65rem;
         line-height: 1.45;
     }
@@ -410,9 +409,9 @@ def inject_custom_css() -> None:
         align-items: center;
     }
     .metric-pill {
-        background: rgba(6, 17, 33, 0.65);
-        color: #CBD5E1;
-        border: 1px solid rgba(148, 163, 184, 0.24);
+        background: #F1F5F9;
+        color: #334155;
+        border: 1px solid #CBD5E1;
         border-radius: 8px;
         padding: 0.22rem 0.6rem;
         font-size: 0.79rem;
@@ -425,44 +424,43 @@ def inject_custom_css() -> None:
         display: flex;
         justify-content: space-between;
         font-size: 0.80rem;
-        color: #94A3B8;
+        color: #475569;
         margin-bottom: 0.3rem;
         font-weight: 600;
     }
     .conf-bar-header span strong {
-        color: #38BDF8;
+        color: #0284C7;
     }
     .conf-bar-track {
         width: 100%;
         height: 9px;
-        background: rgba(6, 17, 33, 0.75);
+        background: #E2E8F0;
         border-radius: 999px;
         overflow: hidden;
-        border: 1px solid rgba(56, 189, 248, 0.18);
+        border: 1px solid #CBD5E1;
     }
     .conf-bar-fill {
         height: 100%;
         border-radius: 999px;
-        background: linear-gradient(90deg, #0284C7 0%, #38BDF8 55%, #22D3EE 100%);
-        box-shadow: 0 0 10px rgba(34, 211, 238, 0.45);
+        background: linear-gradient(90deg, #0284C7 0%, #0EA5E9 55%, #06B6D4 100%);
     }
     .promo-tip-box {
-        background: rgba(14, 165, 233, 0.12);
-        border: 1px solid rgba(56, 189, 248, 0.26);
+        background: #F0F9FF;
+        border: 1px solid #BAE6FD;
         border-radius: 12px;
         padding: 0.7rem 0.9rem;
         font-size: 0.86rem;
-        color: #E2E8F0;
+        color: #1E293B;
         line-height: 1.5;
     }
 
-    /* Gallery PNG Frame & Dark Insight Caption */
+    /* Gallery PNG Frame & Coastal Insight Caption */
     div[data-testid="stImage"] {
-        background: #F8FAFC !important;
+        background: #FFFFFF !important;
         padding: 10px !important;
         border-radius: 12px !important;
-        border: 1px solid rgba(56, 189, 248, 0.25) !important;
-        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+        border: 1px solid #E2E8F0 !important;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
     }
     div[data-testid="stImage"] img {
         border-radius: 8px !important;
@@ -470,34 +468,34 @@ def inject_custom_css() -> None:
     .gallery-title {
         font-size: 0.96rem;
         font-weight: 700;
-        color: #F0F9FF;
+        color: #0F172A;
         margin-bottom: 0.55rem;
     }
     .gallery-insight {
-        background: rgba(6, 17, 33, 0.72);
-        border: 1px solid rgba(56, 189, 248, 0.18);
+        background: #F0F9FF;
+        border: 1px solid #BAE6FD;
         border-radius: 10px;
         padding: 0.7rem 0.9rem;
         margin-top: 0.65rem;
         font-size: 0.84rem;
-        color: #CBD5E1;
+        color: #1E293B;
         line-height: 1.5;
     }
 
     /* Strategy Cards */
     .strategy-card {
-        background: linear-gradient(180deg, #132944 0%, #0E1E34 100%);
-        border: 1px solid rgba(56, 189, 248, 0.20);
+        background: #FFFFFF;
+        border: 1px solid rgba(2, 132, 199, 0.18);
         border-radius: 14px;
         padding: 1.05rem 1.2rem;
-        box-shadow: 0 4px 14px rgba(2, 12, 27, 0.30);
+        box-shadow: 0 4px 14px rgba(14, 116, 144, 0.06);
         margin-bottom: 0.8rem;
     }
     .strategy-cat {
         display: inline-block;
-        background: rgba(34, 211, 238, 0.14);
-        color: #22D3EE;
-        border: 1px solid rgba(34, 211, 238, 0.32);
+        background: #ECFEFF;
+        color: #0E7490;
+        border: 1px solid #A5F3FC;
         font-size: 0.74rem;
         font-weight: 700;
         padding: 0.18rem 0.65rem;
@@ -505,51 +503,54 @@ def inject_custom_css() -> None:
         margin-bottom: 0.5rem;
     }
     .strategy-body {
-        color: #E2E8F0;
+        color: #1E293B;
         font-size: 0.91rem;
         line-height: 1.55;
     }
 
     /* Quick Prompt Chip Buttons in Chatbot */
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.quick-prompts-marker) button {
-        border: 1px solid rgba(56, 189, 248, 0.40) !important;
-        background: rgba(14, 165, 233, 0.12) !important;
-        color: #E0F2FE !important;
+        border: 1px solid rgba(2, 132, 199, 0.35) !important;
+        background: #FFFFFF !important;
+        color: #0369A1 !important;
         border-radius: 999px !important;
         font-size: 0.80rem !important;
         font-weight: 600 !important;
         padding: 0.4rem 0.8rem !important;
+        box-shadow: 0 2px 8px rgba(2, 132, 199, 0.08) !important;
         transition: all 0.18s ease !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.quick-prompts-marker) button:hover {
-        background: rgba(56, 189, 248, 0.24) !important;
-        border-color: #38BDF8 !important;
+        background: #E0F2FE !important;
+        border-color: #0284C7 !important;
         transform: translateY(-2px) !important;
     }
 
     /* Chat Message Bubbles */
     div[data-testid="stChatMessage"] {
-        background: #0F2138 !important;
-        border: 1px solid rgba(56, 189, 248, 0.20) !important;
+        background: #FFFFFF !important;
+        border: 1px solid rgba(2, 132, 199, 0.18) !important;
         border-radius: 14px !important;
         padding: 0.9rem 1.1rem !important;
         margin-bottom: 0.65rem !important;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04) !important;
     }
 
     /* Footer Disclaimer Box */
     .footer-box {
-        background: rgba(15, 33, 56, 0.82);
-        border: 1px solid rgba(56, 189, 248, 0.22);
-        border-left: 4px solid #38BDF8;
+        background: #FFFFFF;
+        border: 1px solid #CBD5E1;
+        border-left: 4px solid #0284C7;
         border-radius: 14px;
         padding: 1rem 1.25rem;
         margin-top: 2rem;
-        color: #CBD5E1;
+        color: #334155;
         font-size: 0.86rem;
         line-height: 1.55;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
     }
     .footer-box strong {
-        color: #38BDF8;
+        color: #0369A1;
     }
     </style>
     """
@@ -673,35 +674,35 @@ def load_umkmind_data(excel_path_str: str) -> dict[str, pd.DataFrame]:
 # -----------------------------------------------------------------------------
 # 3. Helper Komponen UI, Filter Bar, Grafik Plotly Dark Mode & Simulator
 # -----------------------------------------------------------------------------
-def style_dark_plotly(fig: go.Figure, height: int = 400) -> go.Figure:
-    """Apply consistent Deep Ocean Coastal Dark Mode styling to Plotly figures."""
+def style_light_plotly(fig: go.Figure, height: int = 400) -> go.Figure:
+    """Apply consistent Bright Coastal Ocean Light Mode styling to Plotly figures."""
     fig.update_layout(
-        template="plotly_dark",
+        template="plotly_white",
         height=height,
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        font=dict(family="Plus Jakarta Sans, sans-serif", color="#E2E8F0", size=12),
-        title_font=dict(family="Plus Jakarta Sans, sans-serif", color="#F0F9FF", size=15),
+        font=dict(family="Plus Jakarta Sans, sans-serif", color="#1E293B", size=12),
+        title_font=dict(family="Plus Jakarta Sans, sans-serif", color="#0F172A", size=15),
         hoverlabel=dict(
-            bgcolor="#0B192E",
-            bordercolor="#38BDF8",
-            font=dict(family="Plus Jakarta Sans, sans-serif", color="#F0F9FF", size=12),
+            bgcolor="#FFFFFF",
+            bordercolor="#0284C7",
+            font=dict(family="Plus Jakarta Sans, sans-serif", color="#0F172A", size=12),
         ),
         margin=dict(l=18, r=18, t=50, b=20),
     )
     fig.update_xaxes(
         showgrid=True,
-        gridcolor="rgba(148, 163, 184, 0.15)",
-        zerolinecolor="rgba(148, 163, 184, 0.2)",
-        tickfont=dict(color="#CBD5E1"),
-        title_font=dict(color="#94A3B8"),
+        gridcolor="rgba(148, 163, 184, 0.25)",
+        zerolinecolor="rgba(148, 163, 184, 0.35)",
+        tickfont=dict(color="#334155"),
+        title_font=dict(color="#475569"),
     )
     fig.update_yaxes(
         showgrid=True,
-        gridcolor="rgba(148, 163, 184, 0.15)",
-        zerolinecolor="rgba(148, 163, 184, 0.2)",
-        tickfont=dict(color="#CBD5E1"),
-        title_font=dict(color="#94A3B8"),
+        gridcolor="rgba(148, 163, 184, 0.25)",
+        zerolinecolor="rgba(148, 163, 184, 0.35)",
+        tickfont=dict(color="#334155"),
+        title_font=dict(color="#475569"),
     )
     return fig
 
@@ -1279,7 +1280,7 @@ def render_page_apriori(data: dict[str, pd.DataFrame]) -> None:
                 y="confidence",
                 size="lift",
                 color="lift",
-                color_continuous_scale=[[0.0, "#0EA5E9"], [0.5, "#22D3EE"], [1.0, "#FBBF24"]],
+                color_continuous_scale=[[0.0, "#38BDF8"], [0.5, "#0284C7"], [1.0, "#F59E0B"]],
                 hover_name="rule_label",
                 hover_data={
                     "antecedent": True,
@@ -1298,7 +1299,7 @@ def render_page_apriori(data: dict[str, pd.DataFrame]) -> None:
                 },
                 title="Peta Support vs Confidence (Warna & Ukuran = Lift)",
             )
-            style_dark_plotly(fig_scatter, height=440)
+            style_light_plotly(fig_scatter, height=440)
             fig_scatter.update_yaxes(tickformat=".0%")
             st.plotly_chart(fig_scatter, width="stretch")
 
@@ -1312,7 +1313,7 @@ def render_page_apriori(data: dict[str, pd.DataFrame]) -> None:
                 y="rule_label",
                 orientation="h",
                 color="confidence_pct",
-                color_continuous_scale=[[0.0, "#0369A1"], [0.5, "#38BDF8"], [1.0, "#22D3EE"]],
+                color_continuous_scale=[[0.0, "#7DD3FC"], [0.5, "#0284C7"], [1.0, "#0C4A6E"]],
                 hover_data={
                     "antecedent": True,
                     "consequent": True,
@@ -1328,8 +1329,8 @@ def render_page_apriori(data: dict[str, pd.DataFrame]) -> None:
                 },
                 title="Top 10 Association Rules berdasarkan Lift Tertinggi",
             )
-            style_dark_plotly(fig_bar, height=440)
-            fig_bar.update_yaxes(tickfont=dict(size=10, color="#E2E8F0"))
+            style_light_plotly(fig_bar, height=440)
+            fig_bar.update_yaxes(tickfont=dict(size=10, color="#334155"))
             st.plotly_chart(fig_bar, width="stretch")
 
     with st.container(border=True):
@@ -1448,7 +1449,7 @@ def render_page_simulator(data: dict[str, pd.DataFrame]) -> None:
             promo_html = get_promo_action_html(float(row["confidence"]), lift_val, bundle_price)
             title_html = (
                 f"Jika pelanggan membeli <strong>{html.escape(row['antecedent'])}</strong>, tawarkan bundling dengan "
-                f"<span style='color:#38BDF8;'>{html.escape(row['consequent'])}</span>"
+                f"<span style='color:#0284C7;'>{html.escape(row['consequent'])}</span>"
             )
             with sim_cols[idx % 2]:
                 render_simulator_card(
@@ -1476,7 +1477,7 @@ def render_page_simulator(data: dict[str, pd.DataFrame]) -> None:
             promo_html = get_promo_action_html(float(row["confidence"]), lift_val, None)
             title_html = (
                 f"Jika pelanggan membeli <strong>{html.escape(row['antecedent'])}</strong>, tawarkan bundling dengan "
-                f"<span style='color:#22D3EE;'>{html.escape(row['consequent'])}</span>"
+                f"<span style='color:#0891B2;'>{html.escape(row['consequent'])}</span>"
             )
             with comp_cols[idx % 2]:
                 render_simulator_card(
@@ -1500,7 +1501,7 @@ def render_page_simulator(data: dict[str, pd.DataFrame]) -> None:
                 lift_val = float(row["lift"])
                 title_html = (
                     f"Saat pelanggan membeli <strong>{html.escape(row['antecedent'])}</strong>, mereka juga mengambil "
-                    f"<span style='color:#38BDF8;'>{html.escape(row['consequent'])}</span>"
+                    f"<span style='color:#0284C7;'>{html.escape(row['consequent'])}</span>"
                 )
                 with rev_cols[idx % 2]:
                     render_simulator_card(
@@ -1537,7 +1538,7 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
             render_html('<div class="ocean-card-marker"></div>')
             fig_bulan = go.Figure()
             bar_colors = [
-                "#64748B" if g == "Des" else ("#22D3EE" if g == "Nov" else "#38BDF8")
+                "#94A3B8" if g == "Des" else ("#0891B2" if g == "Nov" else "#0284C7")
                 for g in bulan_summary["Grup"]
             ]
             fig_bulan.add_trace(
@@ -1556,19 +1557,19 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
                 text="Des 2011 hanya s/d 9 Des 2011<br>(bukan penurunan penjualan)",
                 showarrow=True,
                 arrowhead=2,
-                arrowcolor="#FBBF24",
+                arrowcolor="#D97706",
                 ax=-58,
                 ay=-58,
-                bgcolor="rgba(11, 25, 46, 0.92)",
-                bordercolor="#FBBF24",
-                font=dict(size=11, color="#FDE68A"),
+                bgcolor="#FEF3C7",
+                bordercolor="#D97706",
+                font=dict(size=11, color="#92400E"),
             )
             fig_bulan.update_layout(
                 title="Tren Aktivitas Transaksi Produk Unggulan per Bulan",
                 xaxis_title="Bulan",
                 yaxis_title="Akumulasi Transaksi",
             )
-            style_dark_plotly(fig_bulan, height=390)
+            style_light_plotly(fig_bulan, height=390)
             st.plotly_chart(fig_bulan, width="stretch")
             st.info(
                 "📌 **Catatan Data Desember 2011:** Penurunan pada bulan Desember terjadi karena data transaksi "
@@ -1587,13 +1588,13 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
             heat_df = heat_df.reindex(columns=[m for m in MONTH_ORDER if m in heat_df.columns])
             fig_heat = px.imshow(
                 heat_df,
-                color_continuous_scale=[[0.0, "#082F49"], [0.5, "#0EA5E9"], [1.0, "#22D3EE"]],
+                color_continuous_scale=[[0.0, "#F0F9FF"], [0.5, "#38BDF8"], [1.0, "#0369A1"]],
                 aspect="auto",
                 labels=dict(x="Bulan", y="Produk", color="Indeks Afinitas"),
                 title="Indeks Afinitas Musiman Top 10 Produk (>1 = Lebih Khas)",
             )
-            style_dark_plotly(fig_heat, height=455)
-            fig_heat.update_yaxes(tickfont=dict(size=9, color="#E2E8F0"))
+            style_light_plotly(fig_heat, height=455)
+            fig_heat.update_yaxes(tickfont=dict(size=9, color="#334155"))
             st.plotly_chart(fig_heat, width="stretch")
 
     # Wilayah / Negara dengan toggle Sembunyikan UK
@@ -1627,7 +1628,7 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
                 y="Grup",
                 orientation="h",
                 color="Afinitas_Tertinggi",
-                color_continuous_scale=[[0.0, "#0369A1"], [0.5, "#38BDF8"], [1.0, "#FBBF24"]],
+                color_continuous_scale=[[0.0, "#7DD3FC"], [0.5, "#0284C7"], [1.0, "#0891B2"]],
                 text="Total_Transaksi",
                 hover_data={"Produk_Khas": True, "Afinitas_Tertinggi": ":.2f"},
                 labels={
@@ -1641,8 +1642,8 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
                     else "Distribusi Transaksi per Wilayah/Negara (UK ~90,3%)"
                 ),
             )
-            fig_negara.update_traces(texttemplate="%{text:,}", textposition="outside", textfont=dict(color="#E2E8F0"))
-            style_dark_plotly(fig_negara, height=360)
+            fig_negara.update_traces(texttemplate="%{text:,}", textposition="outside", textfont=dict(color="#0F172A"))
+            style_light_plotly(fig_negara, height=360)
             fig_negara.update_layout(margin=dict(l=18, r=55, t=50, b=20))
             st.plotly_chart(fig_negara, width="stretch")
 
@@ -1678,11 +1679,11 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
                 x="Grup",
                 y="Transaksi",
                 color="Transaksi",
-                color_continuous_scale=[[0.0, "#082F49"], [0.5, "#0EA5E9"], [1.0, "#38BDF8"]],
+                color_continuous_scale=[[0.0, "#BAE6FD"], [0.5, "#0284C7"], [1.0, "#0369A1"]],
                 title="Pola Volume Transaksi Berdasarkan Hari",
                 labels={"Grup": "Hari", "Transaksi": "Akumulasi Transaksi"},
             )
-            style_dark_plotly(fig_hari, height=330)
+            style_light_plotly(fig_hari, height=330)
             fig_hari.update_layout(showlegend=False)
             st.plotly_chart(fig_hari, width="stretch")
 
@@ -1698,11 +1699,11 @@ def render_page_musiman_strategi(data: dict[str, pd.DataFrame]) -> None:
                 x="Grup",
                 y="Transaksi",
                 color="Transaksi",
-                color_continuous_scale=[[0.0, "#0E7490"], [0.5, "#06B6D4"], [1.0, "#22D3EE"]],
+                color_continuous_scale=[[0.0, "#A5F3FC"], [0.5, "#0891B2"], [1.0, "#0E7490"]],
                 title="Pola Volume Transaksi Berdasarkan Waktu Belanja",
                 labels={"Grup": "Rentang Waktu", "Transaksi": "Akumulasi Transaksi"},
             )
-            style_dark_plotly(fig_waktu, height=330)
+            style_light_plotly(fig_waktu, height=330)
             fig_waktu.update_layout(showlegend=False)
             st.plotly_chart(fig_waktu, width="stretch")
 
